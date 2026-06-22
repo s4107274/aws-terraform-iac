@@ -1,0 +1,15 @@
+# Copy this file to terraform.tfvars and fill in your values.
+# terraform.tfvars is gitignored and should NEVER be committed.
+
+aws_region         = "ap-southeast-2"
+project_name       = "aws-terraform-iac"
+environment        = "dev"
+
+vpc_cidr           = "10.0.0.0/16"
+public_subnet_cidr = "10.0.1.0/24"
+
+instance_type      = "t2.micro"
+key_pair_name      = "your-existing-keypair-name"   # Must already exist in AWS Console
+ssh_allowed_cidr   = "0.0.0.0/0"                    # Replace with your IP: "203.x.x.x/32"
+
+s3_app_bucket_suffix = "abc123"                      # Must be globally unique — use random chars
